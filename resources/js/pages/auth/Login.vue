@@ -11,6 +11,8 @@ import { register } from '@/routes';
 import { store } from '@/routes/login';
 import { request } from '@/routes/password';
 import { Form, Head } from '@inertiajs/vue3';
+import { error } from 'console';
+import { errorMessages } from 'vue/compiler-sfc';
 
 defineProps<{
     status?: string;
